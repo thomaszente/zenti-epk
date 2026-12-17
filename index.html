@@ -350,8 +350,9 @@ form>.btn{justify-self:start;cursor:pointer}
 #bk .miss{border-color:var(--hue)!important;box-shadow:0 0 0 1px var(--hue)}
 .btn[disabled]{opacity:.55;cursor:default}
 @media (max-width:860px){.book{grid-template-columns:1fr}}
-.bkapp{margin-top:22px;color:var(--bone-dim);font-size:var(--t-s);line-height:1.55;max-width:34ch}
-.bkapp a{display:inline-block;margin-top:8px}
+.bkapp{margin-top:18px;color:var(--bone-dim);font-size:var(--t-s);line-height:1.55;max-width:32ch}
+.bkmore{margin:2px 0 0;color:var(--bone-mute);font-size:var(--t-s);line-height:1.6;max-width:52ch}
+#bk .opt{color:var(--bone-mute);font-size:12px;letter-spacing:.04em}
 .trk{display:inline-flex;margin-top:12px}
 @media (max-width:640px){.row3{grid-template-columns:1fr}}
 @media (max-width:480px){.row2{grid-template-columns:1fr}}
@@ -601,37 +602,17 @@ body.hasbar .toast{bottom:calc(100px + env(safe-area-inset-bottom,0px))}
         <p class="addr"><b id="b-addr">zentimusic@gmail.com</b><button class="btn line sm" type="button" id="addr-copy">Copy address</button></p>
         <a class="txt" href="https://instagram.com/zentimusic">@zentimusic</a>
         <a class="txt" href="https://instagram.com/cosmotion.space">@cosmotion.space</a>
-        <p class="bkapp">Every request gets a private booking page: offer, Simple Agreement to sign online, deposit, rider and show details in one place.<br><a class="txt" href="https://zenti-booking.vercel.app">Open the booking app ↗</a></p>
+        <p class="bkapp">A few lines is enough to start. Every inquiry goes straight to Thomas, who replies personally.</p>
       </div>
       <form id="bk" novalidate>
-        <p class="bkh">Your details</p>
         <div class="row2"><div class="field"><label for="b-name">Your name <i>*</i></label><input id="b-name" name="name" type="text" required autocomplete="name"></div><div class="field"><label for="b-email">Email <i>*</i></label><input id="b-email" name="email" type="email" required autocomplete="email"></div></div>
-        <div class="row2"><div class="field"><label for="b-phone">Phone <i>*</i></label><input id="b-phone" name="phone" type="tel" required autocomplete="tel"></div><div class="field"><label for="b-company">Company / collective</label><input id="b-company" name="company" type="text" autocomplete="organization"></div></div>
-        <div class="row2"><div class="field"><label for="b-legalEntity">Contracting legal entity <i>*</i></label><input id="b-legalEntity" name="legalEntity" type="text" required placeholder="Company name on the contract"></div><div class="field"><label for="b-signatory">Authorized contract signatory <i>*</i></label><input id="b-signatory" name="signatory" type="text" required placeholder="Name & title"></div></div>
-        <div class="field"><label for="b-instagram">Instagram</label><input id="b-instagram" name="instagram" type="text" placeholder="@yourparty"></div>
-        <p class="bkh">The event</p>
-        <div class="field"><label for="b-event">Event name <i>*</i></label><input id="b-event" name="event" type="text" required></div>
-        <div class="row2"><div class="field"><label for="b-eventType">Type of event <i>*</i></label><select id="b-eventType" name="eventType" required><option value="">—</option><option>Club</option><option>Festival</option><option>Private event</option><option>Corporate</option><option>After-hours</option><option>Retreat</option><option>Day party / rooftop</option><option>Concert / showcase</option><option>Wedding / celebration</option><option>Brand activation / launch</option><option>Guest mix or podcast</option><option>Other</option></select></div><div class="field"><label for="b-access">Public or private? <i>*</i></label><select id="b-access" name="access" required><option value="">—</option><option>Public — ticketed</option><option>Public — free</option><option>Private / invite-only</option></select></div></div>
-        <div class="row2"><div class="field"><label for="b-venue">Venue <i>*</i></label><input id="b-venue" name="venue" type="text" required></div><div class="field"><label for="b-city">City <i>*</i></label><input id="b-city" name="city" type="text" required autocomplete="address-level2"></div></div>
-        <div class="row2"><div class="field"><label for="b-date">Date <i>*</i></label><input id="b-date" name="date" type="date" required></div><div class="field"><label for="b-altDate">Backup date</label><input id="b-altDate" name="altDate" type="date"></div></div>
-        <div class="row2"><div class="field"><label for="b-capacity">Venue capacity <i>*</i></label><input id="b-capacity" name="capacity" type="text" required placeholder="e.g. 400"></div><div class="field"><label for="b-attendance">Expected attendance <i>*</i></label><input id="b-attendance" name="attendance" type="text" required placeholder="e.g. 300"></div></div>
-        <div class="row2"><div class="field"><label for="b-ticketPrice">Ticket price <i id="b-tpStar">*</i></label><input id="b-ticketPrice" name="ticketPrice" placeholder="e.g. $25 GA / $40 door"></div><div class="field"><label for="b-stages">Stages / rooms operating</label><input id="b-stages" name="stages" type="text" placeholder="e.g. 2 rooms"></div></div>
-        <div class="field"><label for="b-soundSystem">Sound system installed</label><input id="b-soundSystem" name="soundSystem" type="text" placeholder="e.g. Funktion-One, Void, L-Acoustics"></div>
-        <div class="field"><label for="b-link">Event link (tickets, IG, RA)</label><input id="b-link" name="link" type="url" placeholder="https://"></div>
-        <p class="bkh">Music &amp; lineup</p>
-        <div class="field"><label for="b-concept">Event concept / musical direction <i>*</i></label><textarea id="b-concept" name="concept" required placeholder="The vibe, theme and sound of the night"></textarea></div>
-        <div class="field"><label for="b-musicExpect">Any specific musical expectations?</label><input id="b-musicExpect" name="musicExpect" type="text" placeholder="Warm-up, peak time, closing set…"></div>
-        <div class="field"><label for="b-lineup">Lineup — confirmed or being considered <i>*</i></label><input id="b-lineup" name="lineup" type="text" required></div>
-        <div class="field"><label for="b-pastArtists">Notable artists you've booked before</label><input id="b-pastArtists" name="pastArtists" type="text"></div>
-        <div class="row2"><div class="field"><label for="b-setTime">Ideal set time</label><input id="b-setTime" name="setTime" type="text" placeholder="e.g. 11p–1a"></div><div class="field"><label for="b-setLength">Set length</label><select id="b-setLength" name="setLength"><option>1 hour</option><option selected>1.5 hours</option><option>2 hours</option><option>3+ hours / open-close</option><option>Not sure yet</option></select></div></div>
-        <p class="bkh">Offer &amp; promotion</p>
-        <div class="row2"><div class="field"><label for="b-offer">Offer (USD) <i>*</i></label><input id="b-offer" name="offer" type="text" required placeholder="Fee you have in mind"></div><div class="field"><label for="b-outOfTown">Outside Austin, TX?</label><select id="b-outOfTown" name="outOfTown"><option value="no">No — Austin</option><option value="yes">Yes — travel & hotel needed</option></select></div></div>
-        <div class="row3"><div class="field"><label for="b-paidAds">Paid advertising planned? <i>*</i></label><select id="b-paidAds" name="paidAds" required><option value="">—</option><option>Yes</option><option>No</option><option>Not sure yet</option></select></div><div class="field"><label for="b-photoVideo">Pro photo / video provided? <i>*</i></label><select id="b-photoVideo" name="photoVideo" required><option value="">—</option><option>Yes</option><option>No</option><option>Not sure yet</option></select></div><div class="field"><label for="b-collabPosts">Collab social posts with ZENTI? <i>*</i></label><select id="b-collabPosts" name="collabPosts" required><option value="">—</option><option>Yes</option><option>No</option><option>Not sure yet</option></select></div></div>
-        <div class="field"><label for="b-sponsors">Sponsors / brand affiliations</label><input id="b-sponsors" name="sponsors" type="text"></div>
-        <div class="field"><label for="b-notes">Anything else?</label><textarea id="b-notes" name="notes" placeholder="Hospitality, green room, anything we should know"></textarea></div>
+        <div class="row2"><div class="field"><label for="b-event">Event or venue <i>*</i></label><input id="b-event" name="event" type="text" required></div><div class="field"><label for="b-city">City <i>*</i></label><input id="b-city" name="city" type="text" required autocomplete="address-level2"></div></div>
+        <div class="row2"><div class="field"><label for="b-date">Date <i>*</i></label><input id="b-date" name="date" type="date" required></div><div class="field"><label for="b-offer">Budget <span class="opt">optional</span></label><input id="b-offer" name="offer" type="text" placeholder="Fee you have in mind"></div></div>
+        <div class="field"><label for="b-notes">Anything else? <span class="opt">optional</span></label><textarea id="b-notes" name="notes" placeholder="Set time, capacity, lineup, the vibe of the night"></textarea></div>
         <div class="hp" aria-hidden="true"><label for="b-co">Company</label><input id="b-co" tabindex="-1" autocomplete="off"></div>
-        <button class="btn solid" type="submit" id="b-send">Send booking request</button>
+        <button class="btn solid" type="submit" id="b-send">Send inquiry</button>
         <p class="formwarn" id="b-warn" hidden></p>
+        <p class="bkmore">Ready to make a formal offer? The <a class="txt" href="https://zenti-booking.vercel.app">full booking form ↗</a> opens a private page with the agreement, deposit and rider.</p>
         <div class="out" id="b-out" role="status" aria-live="polite">
           <p class="sent" id="b-sent" hidden></p>
           <pre id="b-text"></pre>
@@ -1035,7 +1016,7 @@ var Journey=(function(){
     g.textAlign='left';g.fillText('Energy',pad,16);
   }
   range.addEventListener('input',function(){pick(+range.value)});
-  $('jr-book').addEventListener('click',function(){$('b-setTime').value=SLOTS[sel].k+' slot';$('book').scrollIntoView({behavior:fx?'smooth':'auto'});toast(SLOTS[sel].k+' slot added to your request')});
+  $('jr-book').addEventListener('click',function(){var n=$('b-notes'),line=SLOTS[sel].k+' slot';if(n&&n.value.indexOf(line)<0)n.value=n.value?n.value.replace(/\s*$/,'')+'\n'+line:line;$('book').scrollIntoView({behavior:fx?'smooth':'auto'});toast(SLOTS[sel].k+' slot added to your inquiry')});
   pick(2);
   var api={draw:draw,vis:true};
   if('IntersectionObserver' in window)new IntersectionObserver(function(en){api.vis=en[0].isIntersecting}).observe(c);
@@ -1045,45 +1026,36 @@ var Journey=(function(){
 /* RIDER */
 $('rider-copy').addEventListener('click',function(){copy('ZENTI technical rider (DJ set)\n\nCDJs: Pioneer CDJ-3000 or CDJ-2000NXS2, at least 2 decks, linked\nMixer: Pioneer DJM-V10, A9 or 900NXS2\nSound: proper booth monitors, high quality PA with sub\n\nIf you have something else, please let us know.\nContact: zentimusic@gmail.com','Rider copied')});
 
-/* BOOKING */
-var v=function(id){return $(id).value.trim()};
+/* BOOKING
+   A short inquiry: it posts to /api/booking, which emails zentimusic@gmail.com.
+   If that route is unavailable, the visitor gets the message to copy or open in their mail app.
+   Promoters ready to make a formal offer are sent to the booking app instead. */
 var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-(function(){var ac=$('b-access'),st=$('b-tpStar');function syncT(){st.style.display=ac.value==='Public — ticketed'?'':'none'}ac.addEventListener('change',syncT);syncT();
-  $('bk').addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('miss')});})();
+$('bk').addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('miss')});
 $('bk').addEventListener('submit',function(e){
   e.preventDefault();
   var f=$('bk'),q={};[].forEach.call(f.querySelectorAll('[name]'),function(el){q[el.name]=el.value.trim()});
-  q.website=v('b-co');
   var warn=$('b-warn'),btn=$('b-send'),email=q.email;
   [].forEach.call(f.querySelectorAll('.miss'),function(x){x.classList.remove('miss')});
   var miss=[].filter.call(f.querySelectorAll('[required]'),function(x){return !x.value.trim()});
-  if(q.access==='Public — ticketed'&&!q.ticketPrice)miss.push($('b-ticketPrice'));
   if(!EMAIL_RE.test(email)&&miss.indexOf($('b-email'))<0)miss.push($('b-email'));
-  function reset(){btn.disabled=false;btn.textContent='Send booking request'}
+  function reset(){btn.disabled=false;btn.textContent='Send inquiry'}
   function showWarn(t){warn.textContent=t;warn.hidden=false;$('b-out').classList.remove('show')}
   if(miss.length){miss.forEach(function(x){x.classList.add('miss')});miss[0].scrollIntoView({behavior:'smooth',block:'center'});miss[0].focus({preventScroll:true});
     return showWarn('Please fill in the '+miss.length+' highlighted '+(miss.length===1?'field':'fields')+' (marked *).')}
   var date='';if(q.date){var p=q.date.split('-');date=new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
-  var L={eventType:'Type',access:'Access',venue:'Venue',city:'City',capacity:'Capacity',attendance:'Expected attendance',ticketPrice:'Tickets',stages:'Stages',soundSystem:'Sound system',concept:'Concept',musicExpect:'Musical expectations',lineup:'Lineup',pastArtists:'Past artists',setTime:'Set time',setLength:'Set length',offer:'Offer (USD)',paidAds:'Paid ads',photoVideo:'Photo / video',collabPosts:'Collab posts',sponsors:'Sponsors',legalEntity:'Legal entity',signatory:'Signatory',link:'Link',notes:'Notes'};
-  var rows=[['Event',q.event],['Date',date]].concat(Object.keys(L).map(function(k){return [L[k],q[k]]})).filter(function(r){return r[1]}).map(function(r){return r[0]+': '+r[1]}).join('\n');
-  var msg='Hi Thomas,\n\nI’d like to book ZENTI.\n\n'+rows+'\n\n'+q.name+'\n'+email+(q.phone?'\n'+q.phone:'');
+  var rows=[['Event',q.event],['City',q.city],['Date',date],['Budget',q.offer],['Notes',q.notes]]
+    .filter(function(r){return r[1]}).map(function(r){return r[0]+': '+r[1]}).join('\n');
+  var msg='Hi Thomas,\n\nI\u2019d like to book ZENTI.\n\n'+rows+'\n\n'+q.name+'\n'+email;
   $('b-text').textContent=msg;
   $('b-mail').href='mailto:zentimusic@gmail.com?subject='+encodeURIComponent('ZENTI booking inquiry: '+q.event)+'&body='+encodeURIComponent(msg);
   function fallback(){reset();warn.hidden=true;$('b-sent').hidden=true;$('b-text').hidden=false;$('b-acts').hidden=false;$('b-note').hidden=false;$('b-out').classList.add('show')}
-  function done(tok){reset();warn.hidden=true;
-    $('b-sent').textContent='Sent. Thomas has your request and will reply to '+email+'. Your private booking link is on its way to your inbox too.';
-    if(tok&&typeof tok==='string'){var a=document.createElement('a');a.className='btn line sm trk';a.href='https://zenti-booking.vercel.app/?b='+encodeURIComponent(tok);a.textContent='Track your booking ↗';$('b-sent').appendChild(document.createElement('br'));$('b-sent').appendChild(a)}
+  function done(){reset();warn.hidden=true;
+    $('b-sent').textContent='Sent. Thomas has your inquiry and will reply to '+email+'.';
     $('b-sent').hidden=false;$('b-text').hidden=true;$('b-acts').hidden=true;$('b-note').hidden=true;$('b-out').classList.add('show')}
-  warn.hidden=true;btn.disabled=true;btn.textContent='Sending…';
-  /* Files the request in ZENTI's booking app, which emails Thomas and returns the promoter's private link.
-     If that is unreachable, fall back to the press kit's own email route, then to the visitor's mail app. */
-  fetch('https://lglfsezwkfkpdamnvwoo.supabase.co/rest/v1/rpc/submit_booking_request',{method:'POST',headers:{'Content-Type':'application/json',apikey:'sb_publishable_RakT_oAPKgYw-MdxIi76Pw_6SANFeM-'},body:JSON.stringify({payload:q})})
-  .then(function(r){return r.ok?r.json():null}).catch(function(){return null})
-  .then(function(tok){
-    if(tok)return done(tok);
-    return fetch('/api/booking',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:q.name,email:email,event:q.event,date:date,city:q.city,slot:q.setTime,type:q.eventType,length:q.setLength,message:rows,company:q.website})})
-      .then(function(r){return r.json().catch(function(){return {}}).then(function(j){if(r.ok&&j.ok)done(null);else fallback()})},fallback);
-  });
+  warn.hidden=true;btn.disabled=true;btn.textContent='Sending\u2026';
+  fetch('/api/booking',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:q.name,email:email,event:q.event,date:date,city:q.city,message:rows,company:q.website=$('b-co').value.trim()})})
+    .then(function(r){return r.json().catch(function(){return {}}).then(function(j){if(r.ok&&j.ok)done();else fallback()})},fallback);
 });
 $('b-copy').addEventListener('click',function(){copy($('b-text').textContent,'Message copied')});
 $('addr-copy').addEventListener('click',function(){copy($('b-addr').textContent,'Address copied')});
